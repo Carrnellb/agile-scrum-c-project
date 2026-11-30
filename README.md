@@ -58,12 +58,14 @@ The team works in Scrum and tracks the backlog and the sprint in Jira. The full 
 
 ## Team
 
+Canvas Group 2, SDC255 (Professor Derrick Major). Scrum roles and module owners are set at Sprint Planning on Dec 8, 2026.
+
 | Member | Scrum role | Modules | GitHub |
 |---|---|---|---|
 | Carrnell Baskerville | | | [Carrnellb](https://github.com/Carrnellb) |
-| | | | |
-| | | | |
-| | | | |
+| Jacob Cummings | | | [Jaccum6784](https://github.com/Jaccum6784) |
+| Roger Nanjoh | | | invited |
+| Rodrigue Ouambo | | | invited |
 
 ## How team members add their code
 

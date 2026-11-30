@@ -7,9 +7,9 @@ The Scrum record for the menu-driven application: what the team planned, how it 
 | Member | Scrum role | Modules owned |
 |---|---|---|
 | Carrnell Baskerville | | |
-| | | |
-| | | |
-| | | |
+| Jacob Cummings | | |
+| Roger Nanjoh | | |
+| Rodrigue Ouambo | | |
 
 ## 2. Product backlog (user story grooming)
 
