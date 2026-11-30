@@ -1,0 +1,13 @@
+# Compiled output (Dev C++ / GCC)
+*.exe
+*.o
+*.obj
+
+# Files Dev C++ generates for each project
+Makefile.win
+*.layout
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
