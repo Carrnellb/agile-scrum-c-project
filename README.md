@@ -47,7 +47,7 @@ gcc src/Application.c -o application
 
 ## Agile process
 
-The team works in Scrum and tracks the backlog and the sprint in Jira. The full record (user stories, priority voting, sprint plan, Scrum progress reports and the retrospective) is in [docs/agile-process.md](docs/agile-process.md). Test results for each module and for the integrated application are in [docs/test-results.md](docs/test-results.md).
+The team works in Scrum and tracks the backlog and the sprint in Jira. The full record (user stories, priority voting, sprint plan, Scrum progress reports and the retrospective) is in [docs/agile-process.md](docs/agile-process.md). Test results for each module and for the integrated application are in [docs/test-results.md](docs/test-results.md). Screenshots of the backlog, sprint and board are in [docs/jira](docs/jira/).
 
 | Phase | Work | Due |
 |---|---|---|
@@ -71,9 +71,34 @@ Canvas Group 2, SDC255 (Professor Derrick Major). Scrum roles and module owners 
 
 1. Open the `src` folder on GitHub.
 2. Click your module's file, then the pencil icon to edit it (or use **Add file > Upload files** to replace it).
-3. Type a short commit message, such as "Build calculateOne module for user story 3", and click **Commit changes**.
+3. Type a commit message that follows the rule below, then click **Commit changes**.
 
 Update the comment block at the top of your module with your name, the Jira key of your user story and the test status.
+
+## Commit messages
+
+Every commit message starts with the Jira key of the user story it belongs to, followed by a short description of what changed. This links each change in the code to the story in the backlog.
+
+~~~
+<JIRA-KEY> <what you did, starting with a verb>
+~~~
+
+Examples, using `KEY` until the team's Jira space is created at Sprint Planning:
+
+~~~
+KEY-3 Build calculateOne module and its input checks
+KEY-5 Fix readFile crash when the file does not exist
+KEY-7 Add test results for the integrated application
+~~~
+
+Rules:
+
+- One user story per commit. If a change touches two stories, commit them separately.
+- Start the description with a verb: Add, Build, Fix, Update or Remove.
+- Keep the first line under about 70 characters.
+- For changes that belong to no story, such as fixing a typo in this README, start with `Docs:` instead of a key.
+
+If the team connects Jira to GitHub with the free GitHub for Jira app, each commit then appears on its Jira story. Smart Commit commands can also add a comment to the story, for example `KEY-3 #comment module passes all tests`.
 
 ## Repository layout
 
@@ -91,5 +116,7 @@ agile-scrum-c-project/
 │   └── calculateTwo.h
 └── docs/
     ├── agile-process.md
-    └── test-results.md
+    ├── test-results.md
+    └── jira/
+        └── README.md        what to capture and how to upload it
 ~~~
