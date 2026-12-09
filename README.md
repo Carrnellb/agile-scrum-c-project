@@ -100,7 +100,7 @@ Rules:
 
 If the team connects Jira to GitHub with the free GitHub for Jira app, each commit then appears on its Jira story. Smart Commit commands can also add a comment to the story, for example `KEY-3 #comment module passes all tests`.
 
-## Repository layout
+G## Repository layout
 
 ~~~
 agile-scrum-c-project/
