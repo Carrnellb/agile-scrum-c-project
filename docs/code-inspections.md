@@ -24,7 +24,7 @@ Each development story has a 1-point code-inspection story in Jira. The inspecto
 | SDC255-20 | SDC255-19 Write to File Function | Roger Nanjoh | To Do | |
 | SDC255-22 | SDC255-21 Read File Function | Roger Nanjoh | To Do | |
 
-**Independent review requested:** on December 10, 2026, Carrnell asked Jacob Cummings (Jira comments on SDC255-16 and SDC255-18, and a review request on GitHub pull request #3) to review `calculateOne.h` and `calculateTwo.h` himself against the five criteria, by Saturday, December 12. His result will be added below each inspection.
+**Independent review requested:** on December 10, 2026, Carrnell asked Jacob Cummings (Jira comments on SDC255-16 and SDC255-18; he can also comment on pull request #3, which is public, but GitHub cannot assign him as a reviewer until he accepts his collaborator invitation) to review `calculateOne.h` and `calculateTwo.h` himself against the five criteria, by Saturday, December 12. His result will be added below each inspection.
 
 **Note on independence:** the code for every module was drafted by Carrnell Baskerville on December 9 so the program would compile end to end, and each owner was asked to review it. Inspections SDC255-16 and SDC255-18 were therefore done by the person who drafted that code, not by an independent reviewer. If Jacob Cummings changes `calculateOne.h` or `calculateTwo.h`, the inspection should be repeated on the new code.
 
