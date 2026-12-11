@@ -19,10 +19,12 @@ Each development story has a 1-point code-inspection story in Jira. The inspecto
 | SDC255-10 | SDC255-9 Menu | Rodrigue Ouambo | To Do | |
 | SDC255-12 | SDC255-11 Option Selector | Rodrigue Ouambo | To Do | |
 | SDC255-14 | SDC255-13 Main Integration Function | Jacob Cummings | To Do | |
-| SDC255-16 | SDC255-15 Calculation 1 Function | Carrnell Baskerville | Done | [below](#sdc255-16-calculation-1-function) |
+| SDC255-16 | SDC255-15 Calculation 1 Function | Carrnell Baskerville | Done; independent review by Jacob pending | [below](#sdc255-16-calculation-1-function) |
 | SDC255-18 | SDC255-17 Calculation 2 Function | Carrnell Baskerville | Done | [below](#sdc255-18-calculation-2-function) |
 | SDC255-20 | SDC255-19 Write to File Function | Roger Nanjoh | To Do | |
 | SDC255-22 | SDC255-21 Read File Function | Roger Nanjoh | To Do | |
+
+**Independent review requested:** on December 10, 2026, Carrnell asked Jacob Cummings (Jira comments on SDC255-16 and SDC255-18, and a review request on GitHub pull request #3) to review `calculateOne.h` and `calculateTwo.h` himself against the five criteria, by Saturday, December 12. His result will be added below each inspection.
 
 **Note on independence:** the code for every module was drafted by Carrnell Baskerville on December 9 so the program would compile end to end, and each owner was asked to review it. Inspections SDC255-16 and SDC255-18 were therefore done by the person who drafted that code, not by an independent reviewer. If Jacob Cummings changes `calculateOne.h` or `calculateTwo.h`, the inspection should be repeated on the new code.
 
@@ -31,6 +33,7 @@ Each development story has a 1-point code-inspection story in Jira. The inspecto
 - **Inspects:** SDC255-15, `src/calculateOne.h`, commit 492bc37 (unchanged at fcf55a7)
 - **Inspector:** Carrnell Baskerville, December 10, 2026
 - **Result:** Passed, no changes required
+- **Independent review (Jacob Cummings):** requested December 10, 2026; pending
 
 | # | Inspection criterion | Evidence | Result |
 |---|---|---|---|
