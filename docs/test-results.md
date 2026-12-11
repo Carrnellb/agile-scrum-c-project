@@ -6,7 +6,9 @@ Results of testing each function module and the integrated application against i
 
 **Test run 1:** December 9, 2026. Compiled with GCC 13.3 using `-std=c89` and `-std=c99` with `-Wall -Wextra -pedantic`: no errors and no warnings. Tests were run by Claude (AI assistant) for Carrnell Baskerville by feeding scripted keyboard input to the program.
 
-**Still to do:** compile and run the integrated tests below in **Dev C++ on Windows**, the course compiler, and record the result as Test run 2. Each story's code inspection in Jira (SDC255-10 to SDC255-22) is also still to be completed by its inspector.
+**Test run 2:** December 10, 2026. Windows build check with MinGW-w64 GCC 13 (`x86_64-w64-mingw32-gcc`), the GCC-for-Windows compiler family that Dev C++ uses, with `-std=gnu90` and `-std=c99` and `-Wall -Wextra -pedantic`: no errors and no warnings; the result is a Windows console program (.exe). The integrated test was repeated on the Linux build (options 1, 2, an out-of-range input, then 5): all passed. Boundary tests for both calculations are in [code-inspections.md](code-inspections.md). Run by Claude (AI assistant) for Carrnell Baskerville.
+
+**Still to do:** open `src/Application.c` in the **Dev C++ IDE on Windows**, compile and run it once, and note the result here. Code inspections completed so far: SDC255-16 and SDC255-18 (see [code-inspections.md](code-inspections.md)); SDC255-10, -12, -14, -20 and -22 are still to be done by their inspectors.
 
 ## Module tests
 
