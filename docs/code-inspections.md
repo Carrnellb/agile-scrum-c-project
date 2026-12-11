@@ -19,7 +19,7 @@ Each development story has a 1-point code-inspection story in Jira. The inspecto
 | SDC255-10 | SDC255-9 Menu | Rodrigue Ouambo | To Do | |
 | SDC255-12 | SDC255-11 Option Selector | Rodrigue Ouambo | To Do | |
 | SDC255-14 | SDC255-13 Main Integration Function | Jacob Cummings | To Do | |
-| SDC255-16 | SDC255-15 Calculation 1 Function | Carrnell Baskerville | Done; independent review by Jacob pending | [below](#sdc255-16-calculation-1-function) |
+| SDC255-16 | SDC255-15 Calculation 1 Function | Carrnell Baskerville | In Progress: passed, waiting on Jacob's independent review | [below](#sdc255-16-calculation-1-function) |
 | SDC255-18 | SDC255-17 Calculation 2 Function | Carrnell Baskerville | Done; independent review by Jacob pending | [below](#sdc255-18-calculation-2-function) |
 | SDC255-20 | SDC255-19 Write to File Function | Roger Nanjoh | To Do | |
 | SDC255-22 | SDC255-21 Read File Function | Roger Nanjoh | To Do | |

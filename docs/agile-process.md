@@ -60,7 +60,7 @@ Status below mirrors the Jira board (rognan5104.atlassian.net, space SDC255, boa
 | SDC255-13 | Main Integration Function | Roger Nanjoh | 8 | To Do (code drafted) |
 | SDC255-14 | Code inspection: Main Integration Function | Jacob Cummings | 1 | To Do |
 | SDC255-15 | Calculation 1 Function | Jacob Cummings | 3 | To Do (code drafted) |
-| SDC255-16 | Code inspection: Calculation 1 | Carrnell Baskerville | 1 | Done, see [code-inspections.md](code-inspections.md) |
+| SDC255-16 | Code inspection: Calculation 1 | Carrnell Baskerville | 1 | In Progress (inspection passed; waiting on Jacob's independent review), see [code-inspections.md](code-inspections.md) |
 | SDC255-17 | Calculation 2 Function | Jacob Cummings | 3 | To Do (code drafted) |
 | SDC255-18 | Code inspection: Calculation 2 | Carrnell Baskerville | 1 | Done, see [code-inspections.md](code-inspections.md) |
 | SDC255-19 | Write to File Function | Rodrigue Ouambo | 5 | To Do (code drafted) |
