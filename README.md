@@ -119,6 +119,7 @@ agile-scrum-c-project/
 └── docs/
     ├── agile-process.md
     ├── test-results.md
+    ├── code-inspections.md
     └── jira/
         └── README.md        what to capture and how to upload it
 ~~~
