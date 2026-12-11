@@ -62,7 +62,7 @@ Status below mirrors the Jira board (rognan5104.atlassian.net, space SDC255, boa
 | SDC255-15 | Calculation 1 Function | Jacob Cummings | 3 | To Do (code drafted) |
 | SDC255-16 | Code inspection: Calculation 1 | Carrnell Baskerville | 1 | In Progress (inspection passed; waiting on Jacob's independent review), see [code-inspections.md](code-inspections.md) |
 | SDC255-17 | Calculation 2 Function | Jacob Cummings | 3 | To Do (code drafted) |
-| SDC255-18 | Code inspection: Calculation 2 | Carrnell Baskerville | 1 | Done, see [code-inspections.md](code-inspections.md) |
+| SDC255-18 | Code inspection: Calculation 2 | Carrnell Baskerville | 1 | In Progress (inspection passed; waiting on Jacob's independent review), see [code-inspections.md](code-inspections.md) |
 | SDC255-19 | Write to File Function | Rodrigue Ouambo | 5 | To Do (code drafted) |
 | SDC255-20 | Code inspection: Write to File | Roger Nanjoh | 1 | To Do |
 | SDC255-21 | Read File Function | Rodrigue Ouambo | 8 | To Do (code drafted) |
@@ -77,7 +77,7 @@ Reports #1 and #2 as recorded by Roger Nanjoh (pull request #1).
 | #1 | Dec 7, 2026 | Repository setup, grooming and sprint planning | Begin module development | |
 | #2 | Dec 8, 2026 | Roles and priorities documented in the sprint plan; repository structure reviewed | Configure final Jira backlog and implement modules | |
 | #3 | Dec 9, 2026 | Jira stories assigned and sprint started; all seven modules coded, compiled and committed (one commit per story); test run 1 passed | Owners review drafted modules; code inspections; Windows build | Inspections not started |
-| #4 | Dec 10, 2026 | Test run 2 (Windows build) passed; inspections SDC255-16 and SDC255-18 passed; SDC255-9 and SDC255-11 moved to Done; pull request #1 merged, #2 closed | Remaining inspections; owners move their stories to Done; Dev C++ run | Five inspections and five owner reviews open |
+| #4 | Dec 10, 2026 | Test run 2 (Windows build) passed; inspections SDC255-16 and SDC255-18 passed (back to In Progress until Jacob's independent review); SDC255-9 and SDC255-11 moved to Done; pull request #1 merged, #2 closed | Remaining inspections; owners move their stories to Done; Dev C++ run | Five inspections and five owner reviews open |
 
 ## 6. Definition of Done
 
